@@ -1,0 +1,2077 @@
+{
+  "loggedAt": "2026-12-11T20:35:19.279Z",
+  "published": [],
+  "screenedOut": 15,
+  "slateDate": "2026-12-11",
+  "numSims": 60000,
+  "propLines": {
+    "file": "board-log/lines/2026-12-11.json",
+    "source": "scoresandodds.com/nba/props (points) and /nba/props/rebounds, read verbatim through a fetch agent",
+    "rows": 26,
+    "priced": 38,
+    "excluded": {
+      "unmatched": [],
+      "ambiguous": [],
+      "notPlaying": [],
+      "ruledOut": [],
+      "thinSample": [],
+      "noBaseline": []
+    }
+  },
+  "constants": {
+    "LEAGUE_AVG_RATING": 114.4,
+    "LEAGUE_AVG_PACE": 99.5,
+    "LEAGUE_PACE_SD": 2.2,
+    "HOME_COURT_POINTS": 1.74,
+    "RATING_SHRINK_MARGIN": 0.555,
+    "RATING_SHRINK_TOTAL": 0.325,
+    "RATING_SHRINK_MARGIN_BLENDED": 0.899,
+    "MARGIN_SD_BLENDED": 14.2,
+    "LEAGUE_MEAN_TOTAL": 231.2,
+    "MARGIN_SD": 15.8,
+    "TOTAL_SD": 19.7,
+    "POSSESSION_SD": 3.2,
+    "OT_MINUTES": 5,
+    "OT_SCORE_SD": 4.2,
+    "REGULATION_MINUTES": 48,
+    "MAX_OT_PERIODS": 4,
+    "REST_POINTS_PER_DAY": 0.35,
+    "MAX_REST_POINTS": 1,
+    "BACK_TO_BACK_POINTS": -1.1,
+    "BLOWOUT_MARGIN": 18,
+    "BLOWOUT_MINUTES_FACTOR": 0.86,
+    "MINUTES_SPREAD_SCALE": 1.4,
+    "MARKET_ANCHOR_WEIGHT": 0.35,
+    "PROP_LINE_ANCHOR": 0.8,
+    "MAX_TRUSTED_MARGIN_DIVERGENCE": 4,
+    "MAX_TRUSTED_TOTAL_DIVERGENCE": 6,
+    "MAX_TRUSTED_PROP_DIVERGENCE_PCT": 0.15,
+    "DIVERGENCE_PENALTY_PER_POINT": 0.015,
+    "DIVERGENCE_VETO_MULTIPLE": 2
+  },
+  "games": [
+    {
+      "gameId": "sa-bos",
+      "espnId": "401909456",
+      "label": "Spurs @ Celtics",
+      "tipoff": "8:00 PM ET",
+      "book": "DraftKings",
+      "away": "SA",
+      "home": "BOS",
+      "projectedAway": 111.77,
+      "projectedHome": 109.39,
+      "projectedTotal": 221.17,
+      "projectedMargin": -2.38,
+      "unshrunkMargin": -3.81,
+      "confidence": 2.2,
+      "distribution": {
+        "marginRange90": [
+          -27,
+          22
+        ],
+        "totalRange90": [
+          188,
+          255
+        ],
+        "marginMedian": -3,
+        "totalMedian": 221,
+        "marginQuartiles": [
+          -12,
+          8
+        ],
+        "totalQuartiles": [
+          207,
+          235
+        ],
+        "coinFlipBand": 0.1696,
+        "blowout": 0.2405,
+        "overtime": 0.0282
+      },
+      "penaltyTotal": 0.22,
+      "veto": null,
+      "odds": {
+        "moneyline": {
+          "home": 109,
+          "away": -129
+        },
+        "spread": {
+          "homeLine": 1.5,
+          "homePrice": -108,
+          "awayPrice": -112
+        },
+        "total": {
+          "line": 213.5,
+          "over": -110,
+          "under": -110
+        },
+        "opening": {
+          "moneyline": {
+            "home": 125,
+            "away": -148
+          },
+          "spreadHomeLine": 2.5
+        }
+      },
+      "players": [
+        {
+          "player": "Victor Wembanyama",
+          "team": "SA",
+          "games": 17,
+          "projectedMinutes": 30.3,
+          "projected": {
+            "points": 31.55,
+            "rebounds": 12.21,
+            "assists": 2.91
+          },
+          "lines": {
+            "points": 30,
+            "rebounds": 12
+          },
+          "modelOnly": {
+            "points": 27.83,
+            "doubleDouble": 0.6417,
+            "twentyPlus": 0.7149
+          },
+          "doubleDouble": 0.7297,
+          "tripleDouble": 0.0051,
+          "atLeastTen": {
+            "points": 0.9821,
+            "rebounds": 0.7377,
+            "assists": 0.0055
+          },
+          "pointsAtLeast": {
+            "10": 0.9821,
+            "15": 0.9128,
+            "20": 0.7899,
+            "25": 0.6397,
+            "30": 0.489,
+            "35": 0.3558,
+            "40": 0.2498
+          }
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "games": 17,
+          "projectedMinutes": 33.7,
+          "projected": {
+            "points": 26.78,
+            "rebounds": 7.91,
+            "assists": 5.85
+          },
+          "lines": {
+            "points": 25.5,
+            "rebounds": 7.5
+          },
+          "modelOnly": {
+            "points": 23.98,
+            "doubleDouble": 0.4042,
+            "twentyPlus": 0.6123
+          },
+          "doubleDouble": 0.3282,
+          "tripleDouble": 0.0429,
+          "atLeastTen": {
+            "points": 0.9694,
+            "rebounds": 0.2654,
+            "assists": 0.1115
+          },
+          "pointsAtLeast": {
+            "10": 0.9694,
+            "15": 0.8655,
+            "20": 0.6966,
+            "25": 0.5118,
+            "30": 0.3503,
+            "35": 0.2255,
+            "40": 0.1385
+          }
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SA",
+          "games": 18,
+          "projectedMinutes": 30.8,
+          "projected": {
+            "points": 17.62,
+            "rebounds": 5.68,
+            "assists": 6.67
+          },
+          "lines": {
+            "points": 16.5,
+            "rebounds": 5.5
+          },
+          "modelOnly": {
+            "points": 16.76,
+            "doubleDouble": 0.2057,
+            "twentyPlus": 0.3082
+          },
+          "doubleDouble": 0.2401,
+          "tripleDouble": 0.0295,
+          "atLeastTen": {
+            "points": 0.8575,
+            "rebounds": 0.1103,
+            "assists": 0.1802
+          },
+          "pointsAtLeast": {
+            "10": 0.8575,
+            "15": 0.5963,
+            "20": 0.3487,
+            "25": 0.1785,
+            "30": 0.0842,
+            "35": 0.0384,
+            "40": 0.0165
+          }
+        },
+        {
+          "player": "Neemias Queta",
+          "team": "BOS",
+          "games": 18,
+          "projectedMinutes": 24.9,
+          "projected": {
+            "points": 10.44,
+            "rebounds": 7.48,
+            "assists": 1.94
+          },
+          "lines": {
+            "points": 9.5,
+            "rebounds": 7
+          },
+          "modelOnly": {
+            "points": 10.58,
+            "doubleDouble": 0.2141,
+            "twentyPlus": 0.0629
+          },
+          "doubleDouble": 0.1629,
+          "tripleDouble": 0.0002,
+          "atLeastTen": {
+            "points": 0.5024,
+            "rebounds": 0.2433,
+            "assists": 0.0007
+          },
+          "pointsAtLeast": {
+            "10": 0.5024,
+            "15": 0.1906,
+            "20": 0.0592,
+            "25": 0.0169,
+            "30": 0.0049,
+            "35": 0.0011,
+            "40": 0.0004
+          }
+        },
+        {
+          "player": "Dylan Harper",
+          "team": "SA",
+          "games": 14,
+          "projectedMinutes": 25.8,
+          "projected": {
+            "points": 18.2,
+            "rebounds": 4.67,
+            "assists": 3.76
+          },
+          "lines": {
+            "points": 17.5,
+            "rebounds": 4.5
+          },
+          "modelOnly": {
+            "points": 14.61,
+            "doubleDouble": 0.0361,
+            "twentyPlus": 0.2133
+          },
+          "doubleDouble": 0.0849,
+          "tripleDouble": 0.003,
+          "atLeastTen": {
+            "points": 0.8505,
+            "rebounds": 0.0731,
+            "assists": 0.0203
+          },
+          "pointsAtLeast": {
+            "10": 0.8505,
+            "15": 0.6076,
+            "20": 0.3726,
+            "25": 0.208,
+            "30": 0.109,
+            "35": 0.054,
+            "40": 0.0269
+          }
+        },
+        {
+          "player": "De'Aaron Fox",
+          "team": "SA",
+          "games": 16,
+          "projectedMinutes": 29.8,
+          "projected": {
+            "points": 14,
+            "rebounds": 3.75,
+            "assists": 5.35
+          },
+          "lines": {
+            "points": 13,
+            "rebounds": 3.5
+          },
+          "modelOnly": {
+            "points": 13.49,
+            "doubleDouble": 0.078,
+            "twentyPlus": 0.1587
+          },
+          "doubleDouble": 0.0797,
+          "tripleDouble": 0.0019,
+          "atLeastTen": {
+            "points": 0.732,
+            "rebounds": 0.013,
+            "assists": 0.083
+          },
+          "pointsAtLeast": {
+            "10": 0.732,
+            "15": 0.3997,
+            "20": 0.1805,
+            "25": 0.0718,
+            "30": 0.0266,
+            "35": 0.0096,
+            "40": 0.0031
+          }
+        },
+        {
+          "player": "Paul George",
+          "team": "BOS",
+          "games": 15,
+          "projectedMinutes": 30.6,
+          "projected": {
+            "points": 18.23,
+            "rebounds": 5.26,
+            "assists": 3.65
+          },
+          "lines": {
+            "points": 17,
+            "rebounds": 5
+          },
+          "modelOnly": {
+            "points": 17.38,
+            "doubleDouble": 0.0722,
+            "twentyPlus": 0.3337
+          },
+          "doubleDouble": 0.0732,
+          "tripleDouble": 0.0022,
+          "atLeastTen": {
+            "points": 0.8713,
+            "rebounds": 0.065,
+            "assists": 0.015
+          },
+          "pointsAtLeast": {
+            "10": 0.8713,
+            "15": 0.6223,
+            "20": 0.3736,
+            "25": 0.201,
+            "30": 0.1,
+            "35": 0.0474,
+            "40": 0.0225
+          }
+        },
+        {
+          "player": "Derrick White",
+          "team": "BOS",
+          "games": 18,
+          "projectedMinutes": 31.8,
+          "projected": {
+            "points": 13.67,
+            "rebounds": 3.74,
+            "assists": 4.98
+          },
+          "lines": {
+            "points": 12.5,
+            "rebounds": 3.5
+          },
+          "modelOnly": {
+            "points": 14.3,
+            "doubleDouble": 0.0609,
+            "twentyPlus": 0.1886
+          },
+          "doubleDouble": 0.0598,
+          "tripleDouble": 0.001,
+          "atLeastTen": {
+            "points": 0.7256,
+            "rebounds": 0.0112,
+            "assists": 0.0604
+          },
+          "pointsAtLeast": {
+            "10": 0.7256,
+            "15": 0.3813,
+            "20": 0.1608,
+            "25": 0.0604,
+            "30": 0.0211,
+            "35": 0.0068,
+            "40": 0.0021
+          }
+        },
+        {
+          "player": "Payton Pritchard",
+          "team": "BOS",
+          "games": 19,
+          "projectedMinutes": 30,
+          "projected": {
+            "points": 14.59,
+            "rebounds": 3.35,
+            "assists": 4.65
+          },
+          "lines": {
+            "points": 13.5
+          },
+          "modelOnly": {
+            "points": 14.33,
+            "doubleDouble": 0.0474,
+            "twentyPlus": 0.1953
+          },
+          "doubleDouble": 0.0476,
+          "tripleDouble": 0.0007,
+          "atLeastTen": {
+            "points": 0.7588,
+            "rebounds": 0.0089,
+            "assists": 0.0467
+          },
+          "pointsAtLeast": {
+            "10": 0.7588,
+            "15": 0.4347,
+            "20": 0.2064,
+            "25": 0.0851,
+            "30": 0.0325,
+            "35": 0.0121,
+            "40": 0.0041
+          }
+        },
+        {
+          "player": "Mitchell Robinson",
+          "team": "BOS",
+          "games": 13,
+          "projectedMinutes": 18.4,
+          "projected": {
+            "points": 5.03,
+            "rebounds": 7.03,
+            "assists": 0.82
+          },
+          "lines": {
+            "points": 4.5,
+            "rebounds": 6.5
+          },
+          "modelOnly": {
+            "points": 4.98,
+            "doubleDouble": 0.0517,
+            "twentyPlus": 0.0012
+          },
+          "doubleDouble": 0.0456,
+          "tripleDouble": 0,
+          "atLeastTen": {
+            "points": 0.0836,
+            "rebounds": 0.233,
+            "assists": 0
+          },
+          "pointsAtLeast": {
+            "10": 0.0836,
+            "15": 0.0099,
+            "20": 0.0013,
+            "25": 0.0002,
+            "30": 0,
+            "35": 0,
+            "40": 0
+          }
+        },
+        {
+          "player": "Julian Champagnie",
+          "team": "SA",
+          "games": 19,
+          "projectedMinutes": 27.6,
+          "projected": {
+            "points": 9.87,
+            "rebounds": 4.82,
+            "assists": 1.59
+          },
+          "lines": {
+            "points": 9,
+            "rebounds": 4.5
+          },
+          "modelOnly": {
+            "points": 10.14,
+            "doubleDouble": 0.0404,
+            "twentyPlus": 0.0471
+          },
+          "doubleDouble": 0.0391,
+          "tripleDouble": 0,
+          "atLeastTen": {
+            "points": 0.4608,
+            "rebounds": 0.0615,
+            "assists": 0.0002
+          },
+          "pointsAtLeast": {
+            "10": 0.4608,
+            "15": 0.1512,
+            "20": 0.0411,
+            "25": 0.0104,
+            "30": 0.0022,
+            "35": 0.0004,
+            "40": 0.0001
+          }
+        },
+        {
+          "player": "Devin Vassell",
+          "team": "SA",
+          "games": 17,
+          "projectedMinutes": 30.7,
+          "projected": {
+            "points": 12.35,
+            "rebounds": 3.75,
+            "assists": 2.64
+          },
+          "lines": {
+            "points": 11.5,
+            "rebounds": 3.5
+          },
+          "modelOnly": {
+            "points": 11.96,
+            "doubleDouble": 0.0122,
+            "twentyPlus": 0.0954
+          },
+          "doubleDouble": 0.0125,
+          "tripleDouble": 0.0001,
+          "atLeastTen": {
+            "points": 0.6488,
+            "rebounds": 0.0119,
+            "assists": 0.0035
+          },
+          "pointsAtLeast": {
+            "10": 0.6488,
+            "15": 0.2978,
+            "20": 0.1098,
+            "25": 0.0365,
+            "30": 0.0112,
+            "35": 0.0032,
+            "40": 0.001
+          }
+        },
+        {
+          "player": "Baylor Scheierman",
+          "team": "BOS",
+          "games": 19,
+          "projectedMinutes": 18.6,
+          "projected": {
+            "points": 5.22,
+            "rebounds": 3.62,
+            "assists": 1.48
+          },
+          "lines": {
+            "points": 4.5
+          },
+          "modelOnly": {
+            "points": 6.04,
+            "doubleDouble": 0.0113,
+            "twentyPlus": 0.0045
+          },
+          "doubleDouble": 0.0078,
+          "tripleDouble": 0,
+          "atLeastTen": {
+            "points": 0.0931,
+            "rebounds": 0.0254,
+            "assists": 0.0002
+          },
+          "pointsAtLeast": {
+            "10": 0.0931,
+            "15": 0.0123,
+            "20": 0.0016,
+            "25": 0.0003,
+            "30": 0.0001,
+            "35": 0,
+            "40": 0
+          }
+        },
+        {
+          "player": "Sam Hauser",
+          "team": "BOS",
+          "games": 19,
+          "projectedMinutes": 22.1,
+          "projected": {
+            "points": 6.45,
+            "rebounds": 3.2,
+            "assists": 1.24
+          },
+          "lines": {
+            "points": 5.5
+          },
+          "modelOnly": {
+            "points": 7.96,
+            "doubleDouble": 0.0074,
+            "twentyPlus": 0.0175
+          },
+          "doubleDouble": 0.0049,
+          "tripleDouble": 0,
+          "atLeastTen": {
+            "points": 0.1693,
+            "rebounds": 0.0119,
+            "assists": 0.0001
+          },
+          "pointsAtLeast": {
+            "10": 0.1693,
+            "15": 0.0295,
+            "20": 0.0042,
+            "25": 0.0006,
+            "30": 0.0001,
+            "35": 0,
+            "40": 0
+          }
+        },
+        {
+          "player": "Harrison Barnes",
+          "team": "SA",
+          "games": 18,
+          "projectedMinutes": 19.4,
+          "projected": {
+            "points": 6.82,
+            "rebounds": 1.88,
+            "assists": 1.31
+          },
+          "lines": null,
+          "modelOnly": null,
+          "doubleDouble": 0.0007,
+          "tripleDouble": 0,
+          "atLeastTen": {
+            "points": 0.2136,
+            "rebounds": 0.001,
+            "assists": 0.0001
+          },
+          "pointsAtLeast": {
+            "10": 0.2136,
+            "15": 0.0482,
+            "20": 0.0099,
+            "25": 0.0019,
+            "30": 0.0004,
+            "35": 0.0001,
+            "40": 0
+          }
+        }
+      ],
+      "markets": [
+        {
+          "label": "Boston Celtics ML",
+          "market": "moneyline",
+          "side": "home",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": 109,
+          "modelProb": 0.4352,
+          "impliedProb": 0.4785,
+          "rawEdge": -0.0433,
+          "adjustedEdge": -0.2633,
+          "qualifies": false,
+          "veto": "moneylines are off the board — the model's margins are compressed against the market and no more accurate than it, so a moneyline edge is the vig on the book's number",
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 37
+        },
+        {
+          "label": "San Antonio Spurs ML",
+          "market": "moneyline",
+          "side": "away",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": -129,
+          "modelProb": 0.5648,
+          "impliedProb": 0.5633,
+          "rawEdge": 0.0015,
+          "adjustedEdge": -0.2185,
+          "qualifies": false,
+          "veto": "moneylines are off the board — the model's margins are compressed against the market and no more accurate than it, so a moneyline edge is the vig on the book's number",
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 18
+        },
+        {
+          "label": "Boston Celtics +1.5",
+          "market": "spread",
+          "side": "home",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": -108,
+          "modelProb": 0.4639,
+          "impliedProb": 0.5192,
+          "rawEdge": -0.0553,
+          "adjustedEdge": -0.2753,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 46
+        },
+        {
+          "label": "San Antonio Spurs -1.5",
+          "market": "spread",
+          "side": "away",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": -112,
+          "modelProb": 0.5361,
+          "impliedProb": 0.5283,
+          "rawEdge": 0.0078,
+          "adjustedEdge": -0.2122,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 12
+        },
+        {
+          "label": "Over 213.5",
+          "market": "total",
+          "side": "over",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": -110,
+          "modelProb": 0.646,
+          "impliedProb": 0.5238,
+          "rawEdge": 0.1222,
+          "adjustedEdge": -0.0978,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 1
+        },
+        {
+          "label": "Under 213.5",
+          "market": "total",
+          "side": "under",
+          "line": null,
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "book": null,
+          "price": -110,
+          "modelProb": 0.354,
+          "impliedProb": 0.5238,
+          "rawEdge": -0.1698,
+          "adjustedEdge": -0.3898,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": null,
+          "modelMean": null,
+          "propBand": null,
+          "slateRank": 58
+        },
+        {
+          "label": "Victor Wembanyama Over 29.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 29.5,
+          "player": "Victor Wembanyama",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -110,
+          "modelProb": 0.4751,
+          "impliedProb": 0.5238,
+          "rawEdge": -0.0487,
+          "adjustedEdge": -0.2687,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 30.9,
+          "modelMean": 27.76,
+          "propBand": [
+            13,
+            26,
+            45
+          ],
+          "slateRank": 42
+        },
+        {
+          "label": "Victor Wembanyama Under 30.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 30.5,
+          "player": "Victor Wembanyama",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -125,
+          "modelProb": 0.533,
+          "impliedProb": 0.5556,
+          "rawEdge": -0.0226,
+          "adjustedEdge": -0.2426,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 31.66,
+          "modelMean": 27.71,
+          "propBand": [
+            13,
+            26,
+            45
+          ],
+          "slateRank": 24
+        },
+        {
+          "label": "Jayson Tatum Over 24.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 24.5,
+          "player": "Jayson Tatum",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -128,
+          "modelProb": 0.4827,
+          "impliedProb": 0.5614,
+          "rawEdge": -0.0787,
+          "adjustedEdge": -0.2987,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 25.81,
+          "modelMean": 24.03,
+          "propBand": [
+            12,
+            22,
+            38
+          ],
+          "slateRank": 52
+        },
+        {
+          "label": "Jayson Tatum Under 26.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 26.5,
+          "player": "Jayson Tatum",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -118,
+          "modelProb": 0.5323,
+          "impliedProb": 0.5413,
+          "rawEdge": -0.009,
+          "adjustedEdge": -0.229,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 27.37,
+          "modelMean": 24.02,
+          "propBand": [
+            12,
+            22,
+            38
+          ],
+          "slateRank": 21
+        },
+        {
+          "label": "Paul George Over 16.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 16.5,
+          "player": "Paul George",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -130,
+          "modelProb": 0.4953,
+          "impliedProb": 0.5652,
+          "rawEdge": -0.0699,
+          "adjustedEdge": -0.2899,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 17.74,
+          "modelMean": 17.38,
+          "propBand": [
+            8,
+            16,
+            28
+          ],
+          "slateRank": 51
+        },
+        {
+          "label": "Paul George Under 17.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 17.5,
+          "player": "Paul George",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -105,
+          "modelProb": 0.5155,
+          "impliedProb": 0.5122,
+          "rawEdge": 0.0033,
+          "adjustedEdge": -0.2167,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 18.56,
+          "modelMean": 17.39,
+          "propBand": [
+            8,
+            16,
+            28
+          ],
+          "slateRank": 16
+        },
+        {
+          "label": "Dylan Harper Over 16.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 16.5,
+          "player": "Dylan Harper",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -105,
+          "modelProb": 0.4625,
+          "impliedProb": 0.5122,
+          "rawEdge": -0.0497,
+          "adjustedEdge": -0.2697,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 17.11,
+          "modelMean": 14.57,
+          "propBand": [
+            7,
+            13,
+            24
+          ],
+          "slateRank": 43
+        },
+        {
+          "label": "Dylan Harper Under 18.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 18.5,
+          "player": "Dylan Harper",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -104,
+          "modelProb": 0.5596,
+          "impliedProb": 0.5098,
+          "rawEdge": 0.0498,
+          "adjustedEdge": -0.1702,
+          "qualifies": false,
+          "veto": "projection 14.6 is 3.9 off the 18.5 line (21%) — the line is the more likely error",
+          "simulatedMean": 18.71,
+          "modelMean": 14.59,
+          "propBand": [
+            7,
+            13,
+            24
+          ],
+          "slateRank": 4
+        },
+        {
+          "label": "Stephon Castle Over 16.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 16.5,
+          "player": "Stephon Castle",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -105,
+          "modelProb": 0.4897,
+          "impliedProb": 0.5122,
+          "rawEdge": -0.0225,
+          "adjustedEdge": -0.2425,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 17.59,
+          "modelMean": 16.81,
+          "propBand": [
+            8,
+            16,
+            27
+          ],
+          "slateRank": 23
+        },
+        {
+          "label": "Stephon Castle Under 16.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 16.5,
+          "player": "Stephon Castle",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -106,
+          "modelProb": 0.5103,
+          "impliedProb": 0.5146,
+          "rawEdge": -0.0042,
+          "adjustedEdge": -0.2242,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 17.59,
+          "modelMean": 16.81,
+          "propBand": [
+            8,
+            16,
+            27
+          ],
+          "slateRank": 20
+        },
+        {
+          "label": "Payton Pritchard Over 12.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 12.5,
+          "player": "Payton Pritchard",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.5095,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.0359,
+          "adjustedEdge": -0.2559,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 13.76,
+          "modelMean": 14.34,
+          "propBand": [
+            7,
+            13,
+            23
+          ],
+          "slateRank": 34
+        },
+        {
+          "label": "Payton Pritchard Under 14.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 14.5,
+          "player": "Payton Pritchard",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -127,
+          "modelProb": 0.5158,
+          "impliedProb": 0.5595,
+          "rawEdge": -0.0436,
+          "adjustedEdge": -0.2636,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 15.35,
+          "modelMean": 14.35,
+          "propBand": [
+            7,
+            13,
+            23
+          ],
+          "slateRank": 38
+        },
+        {
+          "label": "De'Aaron Fox Over 12.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 12.5,
+          "player": "De'Aaron Fox",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -117,
+          "modelProb": 0.4988,
+          "impliedProb": 0.5392,
+          "rawEdge": -0.0404,
+          "adjustedEdge": -0.2604,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 13.56,
+          "modelMean": 13.49,
+          "propBand": [
+            6,
+            12,
+            22
+          ],
+          "slateRank": 35
+        },
+        {
+          "label": "De'Aaron Fox Under 13.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 13.5,
+          "player": "De'Aaron Fox",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.5143,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.0311,
+          "adjustedEdge": -0.2511,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 14.34,
+          "modelMean": 13.48,
+          "propBand": [
+            6,
+            12,
+            22
+          ],
+          "slateRank": 31
+        },
+        {
+          "label": "Derrick White Over 12.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 12.5,
+          "player": "Derrick White",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -102,
+          "modelProb": 0.5096,
+          "impliedProb": 0.505,
+          "rawEdge": 0.0046,
+          "adjustedEdge": -0.2154,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 13.71,
+          "modelMean": 14.31,
+          "propBand": [
+            7,
+            13,
+            23
+          ],
+          "slateRank": 15
+        },
+        {
+          "label": "Derrick White Under 12.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 12.5,
+          "player": "Derrick White",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.4904,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.055,
+          "adjustedEdge": -0.275,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 13.71,
+          "modelMean": 14.31,
+          "propBand": [
+            7,
+            13,
+            23
+          ],
+          "slateRank": 45
+        },
+        {
+          "label": "Devin Vassell Over 10.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 10.5,
+          "player": "Devin Vassell",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -155,
+          "modelProb": 0.5077,
+          "impliedProb": 0.6078,
+          "rawEdge": -0.1001,
+          "adjustedEdge": -0.3201,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 11.52,
+          "modelMean": 11.93,
+          "propBand": [
+            6,
+            11,
+            19
+          ],
+          "slateRank": 56
+        },
+        {
+          "label": "Devin Vassell Under 12.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 12.5,
+          "player": "Devin Vassell",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -124,
+          "modelProb": 0.5231,
+          "impliedProb": 0.5536,
+          "rawEdge": -0.0305,
+          "adjustedEdge": -0.2505,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 13.11,
+          "modelMean": 11.94,
+          "propBand": [
+            6,
+            11,
+            19
+          ],
+          "slateRank": 30
+        },
+        {
+          "label": "Julian Champagnie Over 8.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 8.5,
+          "player": "Julian Champagnie",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -125,
+          "modelProb": 0.5139,
+          "impliedProb": 0.5556,
+          "rawEdge": -0.0417,
+          "adjustedEdge": -0.2617,
+          "qualifies": false,
+          "veto": "projection 10.1 is 1.6 off the 8.5 line (19%) — the line is the more likely error",
+          "simulatedMean": 9.46,
+          "modelMean": 10.08,
+          "propBand": [
+            5,
+            9,
+            17
+          ],
+          "slateRank": 36
+        },
+        {
+          "label": "Julian Champagnie Under 9.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 9.5,
+          "player": "Julian Champagnie",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -121,
+          "modelProb": 0.5037,
+          "impliedProb": 0.5475,
+          "rawEdge": -0.0438,
+          "adjustedEdge": -0.2638,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 10.27,
+          "modelMean": 10.11,
+          "propBand": [
+            5,
+            9,
+            17
+          ],
+          "slateRank": 39
+        },
+        {
+          "label": "Neemias Queta Over 9.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 9.5,
+          "player": "Neemias Queta",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": 101,
+          "modelProb": 0.5022,
+          "impliedProb": 0.4975,
+          "rawEdge": 0.0047,
+          "adjustedEdge": -0.2153,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 10.45,
+          "modelMean": 10.56,
+          "propBand": [
+            5,
+            10,
+            18
+          ],
+          "slateRank": 14
+        },
+        {
+          "label": "Neemias Queta Under 9.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 9.5,
+          "player": "Neemias Queta",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -110,
+          "modelProb": 0.4978,
+          "impliedProb": 0.5238,
+          "rawEdge": -0.026,
+          "adjustedEdge": -0.246,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 10.45,
+          "modelMean": 10.56,
+          "propBand": [
+            5,
+            10,
+            18
+          ],
+          "slateRank": 27
+        },
+        {
+          "label": "Sam Hauser Over 5.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 5.5,
+          "player": "Sam Hauser",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -110,
+          "modelProb": 0.5346,
+          "impliedProb": 0.5238,
+          "rawEdge": 0.0107,
+          "adjustedEdge": -0.2093,
+          "qualifies": false,
+          "veto": "projection 7.9 is 2.4 off the 5.5 line (44%) — the line is the more likely error",
+          "simulatedMean": 6.58,
+          "modelMean": 7.94,
+          "propBand": [
+            3,
+            7,
+            14
+          ],
+          "slateRank": 10
+        },
+        {
+          "label": "Sam Hauser Under 5.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 5.5,
+          "player": "Sam Hauser",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -115,
+          "modelProb": 0.4654,
+          "impliedProb": 0.5349,
+          "rawEdge": -0.0694,
+          "adjustedEdge": -0.2894,
+          "qualifies": false,
+          "veto": "projection 7.9 is 2.4 off the 5.5 line (44%) — the line is the more likely error",
+          "simulatedMean": 6.58,
+          "modelMean": 7.94,
+          "propBand": [
+            3,
+            7,
+            14
+          ],
+          "slateRank": 50
+        },
+        {
+          "label": "Mitchell Robinson Over 4.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 4.5,
+          "player": "Mitchell Robinson",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -114,
+          "modelProb": 0.4978,
+          "impliedProb": 0.5327,
+          "rawEdge": -0.0349,
+          "adjustedEdge": -0.2549,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 5.02,
+          "modelMean": 4.97,
+          "propBand": [
+            2,
+            4,
+            9
+          ],
+          "slateRank": 33
+        },
+        {
+          "label": "Mitchell Robinson Under 4.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 4.5,
+          "player": "Mitchell Robinson",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": 100,
+          "modelProb": 0.5022,
+          "impliedProb": 0.5,
+          "rawEdge": 0.0022,
+          "adjustedEdge": -0.2178,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 5.02,
+          "modelMean": 4.97,
+          "propBand": [
+            2,
+            4,
+            9
+          ],
+          "slateRank": 17
+        },
+        {
+          "label": "Baylor Scheierman Over 4.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 4.5,
+          "player": "Baylor Scheierman",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": 100,
+          "modelProb": 0.523,
+          "impliedProb": 0.5,
+          "rawEdge": 0.023,
+          "adjustedEdge": -0.197,
+          "qualifies": false,
+          "veto": "projection 6.1 is 1.6 off the 4.5 line (35%) — the line is the more likely error",
+          "simulatedMean": 5.35,
+          "modelMean": 6.08,
+          "propBand": [
+            2,
+            5,
+            11
+          ],
+          "slateRank": 5
+        },
+        {
+          "label": "Baylor Scheierman Under 4.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 4.5,
+          "player": "Baylor Scheierman",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -115,
+          "modelProb": 0.477,
+          "impliedProb": 0.5349,
+          "rawEdge": -0.0579,
+          "adjustedEdge": -0.2779,
+          "qualifies": false,
+          "veto": "projection 6.1 is 1.6 off the 4.5 line (35%) — the line is the more likely error",
+          "simulatedMean": 5.35,
+          "modelMean": 6.08,
+          "propBand": [
+            2,
+            5,
+            11
+          ],
+          "slateRank": 48
+        },
+        {
+          "label": "Jordan Walsh Over 3.5 points",
+          "market": "prop",
+          "side": "over",
+          "line": 3.5,
+          "player": "Jordan Walsh",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": 112,
+          "modelProb": 0.5258,
+          "impliedProb": 0.4717,
+          "rawEdge": 0.0541,
+          "adjustedEdge": -0.1659,
+          "qualifies": false,
+          "veto": "projection 5.3 is 1.8 off the 3.5 line (51%) — the line is the more likely error",
+          "simulatedMean": 4.39,
+          "modelMean": 5.27,
+          "propBand": [
+            1,
+            5,
+            10
+          ],
+          "slateRank": 2
+        },
+        {
+          "label": "Jordan Walsh Under 4.5 points",
+          "market": "prop",
+          "side": "under",
+          "line": 4.5,
+          "player": "Jordan Walsh",
+          "stat": "points",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.4981,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.0474,
+          "adjustedEdge": -0.2674,
+          "qualifies": false,
+          "veto": "projection 5.3 is 0.8 off the 4.5 line (17%) — the line is the more likely error",
+          "simulatedMean": 5.19,
+          "modelMean": 5.26,
+          "propBand": [
+            1,
+            5,
+            10
+          ],
+          "slateRank": 41
+        },
+        {
+          "label": "Victor Wembanyama Over 11.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 11.5,
+          "player": "Victor Wembanyama",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.4942,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.0513,
+          "adjustedEdge": -0.2713,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 11.8,
+          "modelMean": 11.53,
+          "propBand": [
+            6,
+            11,
+            18
+          ],
+          "slateRank": 44
+        },
+        {
+          "label": "Victor Wembanyama Under 12.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 12.5,
+          "player": "Victor Wembanyama",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -138,
+          "modelProb": 0.5236,
+          "impliedProb": 0.5798,
+          "rawEdge": -0.0562,
+          "adjustedEdge": -0.2762,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 12.59,
+          "modelMean": 11.54,
+          "propBand": [
+            6,
+            11,
+            18
+          ],
+          "slateRank": 47
+        },
+        {
+          "label": "Jayson Tatum Over 7.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 7.5,
+          "player": "Jayson Tatum",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 100,
+          "modelProb": 0.5157,
+          "impliedProb": 0.5,
+          "rawEdge": 0.0157,
+          "adjustedEdge": -0.2043,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 7.94,
+          "modelMean": 8.5,
+          "propBand": [
+            4,
+            8,
+            13
+          ],
+          "slateRank": 8
+        },
+        {
+          "label": "Jayson Tatum Under 7.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 7.5,
+          "player": "Jayson Tatum",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -121,
+          "modelProb": 0.4843,
+          "impliedProb": 0.5475,
+          "rawEdge": -0.0632,
+          "adjustedEdge": -0.2832,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 7.94,
+          "modelMean": 8.5,
+          "propBand": [
+            4,
+            8,
+            13
+          ],
+          "slateRank": 49
+        },
+        {
+          "label": "Mitchell Robinson Over 6.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 6.5,
+          "player": "Mitchell Robinson",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -125,
+          "modelProb": 0.5105,
+          "impliedProb": 0.5556,
+          "rawEdge": -0.045,
+          "adjustedEdge": -0.265,
+          "qualifies": false,
+          "veto": "projection 7.5 is 1.0 off the 6.5 line (15%) — the line is the more likely error",
+          "simulatedMean": 7.05,
+          "modelMean": 7.51,
+          "propBand": [
+            2,
+            7,
+            13
+          ],
+          "slateRank": 40
+        },
+        {
+          "label": "Mitchell Robinson Under 6.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 6.5,
+          "player": "Mitchell Robinson",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 110,
+          "modelProb": 0.4895,
+          "impliedProb": 0.4762,
+          "rawEdge": 0.0133,
+          "adjustedEdge": -0.2067,
+          "qualifies": false,
+          "veto": "projection 7.5 is 1.0 off the 6.5 line (15%) — the line is the more likely error",
+          "simulatedMean": 7.05,
+          "modelMean": 7.51,
+          "propBand": [
+            2,
+            7,
+            13
+          ],
+          "slateRank": 9
+        },
+        {
+          "label": "Neemias Queta Over 6.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 6.5,
+          "player": "Neemias Queta",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -121,
+          "modelProb": 0.5246,
+          "impliedProb": 0.5475,
+          "rawEdge": -0.0229,
+          "adjustedEdge": -0.2429,
+          "qualifies": false,
+          "veto": "projection 8.1 is 1.6 off the 6.5 line (24%) — the line is the more likely error",
+          "simulatedMean": 7.11,
+          "modelMean": 8.06,
+          "propBand": [
+            3,
+            8,
+            13
+          ],
+          "slateRank": 25
+        },
+        {
+          "label": "Neemias Queta Under 7.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 7.5,
+          "player": "Neemias Queta",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -175,
+          "modelProb": 0.496,
+          "impliedProb": 0.6364,
+          "rawEdge": -0.1404,
+          "adjustedEdge": -0.3604,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 7.91,
+          "modelMean": 8.07,
+          "propBand": [
+            3,
+            8,
+            13
+          ],
+          "slateRank": 57
+        },
+        {
+          "label": "Stephon Castle Over 5.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 5.5,
+          "player": "Stephon Castle",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 102,
+          "modelProb": 0.4802,
+          "impliedProb": 0.495,
+          "rawEdge": -0.0149,
+          "adjustedEdge": -0.2349,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 5.65,
+          "modelMean": 5.11,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 22
+        },
+        {
+          "label": "Stephon Castle Under 5.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 5.5,
+          "player": "Stephon Castle",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -120,
+          "modelProb": 0.5198,
+          "impliedProb": 0.5455,
+          "rawEdge": -0.0256,
+          "adjustedEdge": -0.2456,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 5.65,
+          "modelMean": 5.11,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 26
+        },
+        {
+          "label": "Paul George Over 4.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 4.5,
+          "player": "Paul George",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -155,
+          "modelProb": 0.5098,
+          "impliedProb": 0.6078,
+          "rawEdge": -0.0981,
+          "adjustedEdge": -0.3181,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 4.85,
+          "modelMean": 5.11,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 55
+        },
+        {
+          "label": "Paul George Under 5.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 5.5,
+          "player": "Paul George",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -155,
+          "modelProb": 0.5201,
+          "impliedProb": 0.6078,
+          "rawEdge": -0.0878,
+          "adjustedEdge": -0.3078,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 5.66,
+          "modelMean": 5.1,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 54
+        },
+        {
+          "label": "Julian Champagnie Over 4.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 4.5,
+          "player": "Julian Champagnie",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -113,
+          "modelProb": 0.5042,
+          "impliedProb": 0.5305,
+          "rawEdge": -0.0263,
+          "adjustedEdge": -0.2463,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 4.84,
+          "modelMean": 4.96,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 28
+        },
+        {
+          "label": "Julian Champagnie Under 4.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 4.5,
+          "player": "Julian Champagnie",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 105,
+          "modelProb": 0.4958,
+          "impliedProb": 0.4878,
+          "rawEdge": 0.008,
+          "adjustedEdge": -0.212,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 4.84,
+          "modelMean": 4.96,
+          "propBand": [
+            2,
+            5,
+            9
+          ],
+          "slateRank": 11
+        },
+        {
+          "label": "Dylan Harper Over 4.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 4.5,
+          "player": "Dylan Harper",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 100,
+          "modelProb": 0.4685,
+          "impliedProb": 0.5,
+          "rawEdge": -0.0315,
+          "adjustedEdge": -0.2515,
+          "qualifies": false,
+          "veto": "projection 3.8 is 0.7 off the 4.5 line (15%) — the line is the more likely error",
+          "simulatedMean": 4.61,
+          "modelMean": 3.82,
+          "propBand": [
+            1,
+            4,
+            7
+          ],
+          "slateRank": 32
+        },
+        {
+          "label": "Dylan Harper Under 4.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 4.5,
+          "player": "Dylan Harper",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -111,
+          "modelProb": 0.5315,
+          "impliedProb": 0.5261,
+          "rawEdge": 0.0054,
+          "adjustedEdge": -0.2146,
+          "qualifies": false,
+          "veto": "projection 3.8 is 0.7 off the 4.5 line (15%) — the line is the more likely error",
+          "simulatedMean": 4.61,
+          "modelMean": 3.82,
+          "propBand": [
+            1,
+            4,
+            7
+          ],
+          "slateRank": 13
+        },
+        {
+          "label": "Devin Vassell Over 3.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 3.5,
+          "player": "Devin Vassell",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -136,
+          "modelProb": 0.4924,
+          "impliedProb": 0.5763,
+          "rawEdge": -0.0839,
+          "adjustedEdge": -0.3039,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.73,
+          "modelMean": 3.57,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 53
+        },
+        {
+          "label": "Devin Vassell Under 3.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 3.5,
+          "player": "Devin Vassell",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 120,
+          "modelProb": 0.5076,
+          "impliedProb": 0.4545,
+          "rawEdge": 0.053,
+          "adjustedEdge": -0.167,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.73,
+          "modelMean": 3.57,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 3
+        },
+        {
+          "label": "De'Aaron Fox Over 3.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 3.5,
+          "player": "De'Aaron Fox",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 102,
+          "modelProb": 0.4915,
+          "impliedProb": 0.495,
+          "rawEdge": -0.0035,
+          "adjustedEdge": -0.2235,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.73,
+          "modelMean": 3.54,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 19
+        },
+        {
+          "label": "De'Aaron Fox Under 3.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 3.5,
+          "player": "De'Aaron Fox",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 105,
+          "modelProb": 0.5085,
+          "impliedProb": 0.4878,
+          "rawEdge": 0.0207,
+          "adjustedEdge": -0.1993,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.73,
+          "modelMean": 3.54,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 6
+        },
+        {
+          "label": "Derrick White Over 3.5 rebounds",
+          "market": "prop",
+          "side": "over",
+          "line": 3.5,
+          "player": "Derrick White",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": 110,
+          "modelProb": 0.4919,
+          "impliedProb": 0.4762,
+          "rawEdge": 0.0158,
+          "adjustedEdge": -0.2042,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.72,
+          "modelMean": 3.55,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 7
+        },
+        {
+          "label": "Derrick White Under 3.5 rebounds",
+          "market": "prop",
+          "side": "under",
+          "line": 3.5,
+          "player": "Derrick White",
+          "stat": "rebounds",
+          "threshold": null,
+          "book": null,
+          "price": -115,
+          "modelProb": 0.5081,
+          "impliedProb": 0.5349,
+          "rawEdge": -0.0268,
+          "adjustedEdge": -0.2468,
+          "qualifies": false,
+          "veto": null,
+          "simulatedMean": 3.72,
+          "modelMean": 3.55,
+          "propBand": [
+            1,
+            3,
+            6
+          ],
+          "slateRank": 29
+        }
+      ]
+    }
+  ]
+}
